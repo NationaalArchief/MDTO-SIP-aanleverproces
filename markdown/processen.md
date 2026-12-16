@@ -1,5 +1,5 @@
 # Aanleverproces Submission Information Package
-Een aanleverende organisatie, zoals een archiefvormer, levert informatieobjecten uit een bronsysteem aan een doelsysteem, zoals een e-depot bij een archiefinstelling.  Bij de aanlevering wordt altijd een Submission Information Package (SIP) aangeleverd. Er zijn twee processen van aanleveren: deels of volledig geautomatiseerd.
+Een aanleverende organisatie, zoals een archiefvormer, levert informatieobjecten uit een bronsysteem aan een doelsysteem, zoals een e-depot bij een archiefdienst.  Bij de aanlevering wordt altijd een Submission Information Package (SIP) aangeleverd. Er zijn twee processen van aanleveren: deels of volledig geautomatiseerd.
 De aanlevering van informatieobjecten moet voldoen aan de Baseline informatiebeveiliging Overheidsinformatie (BIO).
 
 ## Processen voor aanlevering
@@ -7,7 +7,7 @@ De aanlevering van informatieobjecten moet voldoen aan de Baseline informatiebev
 ### Deel geautomatiseerd
 De aanlevering van het bronsysteem naar het doelsysteem begint bij het bronsysteem:
 1.    Sip klaar voor verzending: Het bronsysteem genereert een SIP bestand en zet het klaar voorverzending
-2.    Stuur bericht: Een medewerker van de aanleverende partij stuurt een bericht naar de ontvangende partij ( i.e. archiefinstelling).
+2.    Stuur bericht: Een medewerker van de aanleverende partij stuurt een bericht naar de ontvangende partij ( i.e. archiefdienst).
 3.    Bevestig klaar voor ontvangst: Een medewerker van de ontvangende partij bevestigt klaar voor ontvangst.
 4.    Stuur SIP: Het bronsysteem stuurt de SIP naar het doelsysteem.
 5.    Controleer SIP: Het doelsysteem controleert de fysieke integriteit van de SIP, pakt de SIP uit en controleert de aanlevering waaronder controle op de fysieke integriteit van de bestanden. 
